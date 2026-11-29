@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupehunt"
+version = "0.1.0"
+description = "Fast, safe duplicate file finder with optional delete/hardlink."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+classifiers = ["License :: OSI Approved :: MIT License", "Environment :: Console"]
+
+[project.scripts]
+dupehunt = "dupehunt.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
